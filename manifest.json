@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "raven.pomodoro",
+  "name": "Pomodoro",
+  "version": "1.0.0",
+  "author": "Raven4None",
+  "license": "MIT",
+  "homepage": "https://github.com/Raven4None/omarchy-pomodoro",
+  "description": "Pomodoro focus timer in the bar with focus/break cycles, notifications, and a control panel. Control with: omarchy-shell raven.pomodoro.timer toggle|start|pause|reset|skip|status",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "service": {
+    "displayName": "Pomodoro timer",
+    "description": "Keeps the Pomodoro clock running, persists it across shell restarts, and notifies when a phase ends.",
+    "category": "Productivity"
+  },
+  "barWidget": {
+    "displayName": "Pomodoro",
+    "description": "Focus timer with a countdown in the bar and a control panel",
+    "category": "Productivity",
+    "allowMultiple": false
+  }
+}
